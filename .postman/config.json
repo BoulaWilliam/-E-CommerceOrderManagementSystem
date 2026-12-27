@@ -1,0 +1,15 @@
+{
+  "workspace": {
+    "id": "9b8a692f-3acd-4039-8ba4-deb3561c50d6"
+  },
+  "entities": {
+    "environments": [],
+    "flows": [],
+    "globals": [],
+    "mocks": [],
+    "specs": [
+      "..\\E-CommerceOrderManagement.APIs\\obj\\Debug\\net10.0\\EndpointInfo\\E-CommerceOrderManagement.APIs.json"
+    ],
+    "collections": []
+  }
+}
