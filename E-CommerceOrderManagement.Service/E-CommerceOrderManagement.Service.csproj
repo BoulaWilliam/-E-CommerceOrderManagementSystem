@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>E_CommerceOrderManagement.Service</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="17.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity" Version="2.3.15" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.26.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\E-CommerceOrderManagement.Repository\E-CommerceOrderManagement.Repository.csproj" />
+  </ItemGroup>
+
+</Project>
