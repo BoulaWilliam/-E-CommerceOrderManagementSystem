@@ -1,6 +1,0 @@
-<Solution>
-  <Project Path="E-CommerceOrderManagement.APIs/E-CommerceOrderManagement.APIs.csproj" />
-  <Project Path="E-CommerceOrderManagement.Core/E-CommerceOrderManagement.Core.csproj" />
-  <Project Path="E-CommerceOrderManagement.Repository/E-CommerceOrderManagement.Repository.csproj" />
-  <Project Path="E-CommerceOrderManagement.Service/E-CommerceOrderManagement.Service.csproj" />
-</Solution>
