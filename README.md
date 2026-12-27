@@ -1,6 +1,8 @@
 # E-Commerce Order Management System
 
-A RESTful E-Commerce Order Management System built with **ASP.NET Core Web API, Entity Framework Core, and SQL Server**. The application provides product and category management, customer accounts, order processing, inventory control, simulated payments, and discount management.
+A RESTful E-Commerce Order Management System built with **ASP.NET Core Web API, Entity Framework Core, and SQL Server**.
+
+The application provides product and category management, customer accounts, order processing, inventory control, simulated payments, and discount management.
 
 The project demonstrates backend development fundamentals, including Object-Oriented Programming, SOLID principles, layered architecture, dependency injection, asynchronous programming, database relationships, and role-based authorization.
 
@@ -19,7 +21,7 @@ The project demonstrates backend development fundamentals, including Object-Orie
 - [Database Setup and Migrations](#database-setup-and-migrations)
 - [Running the Application](#running-the-application)
 - [Using the API](#using-the-api)
-- [Testing](#testing)
+- [API Testing with Postman](#api-testing-with-postman)
 - [Error Handling and Logging](#error-handling-and-logging)
 - [Project Structure](#project-structure)
 
@@ -340,7 +342,9 @@ Example:
 
 Replace `YOUR_SERVER` with your SQL Server instance name.
 
-If you use SQL Server authentication, configure the connection string accordingly. Never commit database passwords or JWT secrets to GitHub.
+If you use SQL Server authentication, configure the connection string accordingly.
+
+**Security Note:** Never commit database passwords, JWT secrets, or other sensitive configuration values to GitHub.
 
 ### 2. Apply Existing Migrations
 
@@ -395,29 +399,42 @@ For the exact endpoint routes, HTTP methods, request bodies, and response format
 
 ---
 
-## Testing
+## API Testing with Postman
 
-API functionality is verified using the project's organized Postman collection.
+The project includes an organized Postman collection containing requests for the main API modules.
 
-The collection covers the main application modules and includes testing of:
+The Postman files are available in:
 
-- Authentication and role-based authorization.
-- Category and product management.
-- Customer operations.
-- Order creation and management.
-- Payment processing and payment validation.
-- Discount application and validation.
-- Access restrictions between customers.
-- Invalid requests and business rule violations.
+```text
+E-CommerceOrderManagement.APIs/
+└── Postman/
+    ├── collections/
+    └── globals/
+```
 
-### Running Postman Tests
+### Running Postman Requests
 
 1. Start the API.
 2. Open Postman.
-3. Import the project's Postman collection.
-4. Configure the required environment variables, including the API base URL and authentication tokens.
-5. Register or log in to obtain the required tokens.
+3. Import the collection from the project's `Postman/collections` folder.
+4. Configure the required variables, including the API base URL and authentication tokens.
+5. Register or log in to obtain the required JWT tokens.
 6. Execute the requests for each module.
+
+### Tested Modules
+
+- Authentication and authorization.
+- Category management.
+- Product management.
+- Customer management.
+- Order creation and management.
+- Payment processing and validation.
+- Discount creation and application.
+- Role-based access restrictions.
+- Customer resource ownership.
+- Business rule validation and error responses.
+
+The collection helps verify the API workflows and expected HTTP responses.
 
 ---
 
@@ -442,6 +459,9 @@ E-CommerceOrderManagement/
 │   ├── Controllers/
 │   ├── Errors/
 │   ├── Middleware/
+│   ├── Postman/
+│   │   ├── collections/
+│   │   └── globals/
 │   ├── Program.cs
 │   └── appsettings.json
 │
@@ -465,7 +485,7 @@ E-CommerceOrderManagement/
 └── E-CommerceOrderManagement.sln
 ```
 
-*The folder structure above illustrates the intended separation of responsibilities. Adjust individual folder names if they differ in the actual solution.*
+*The folder structure above illustrates the intended separation of responsibilities. Individual folder names may differ depending on the actual implementation.*
 
 ---
 
@@ -473,6 +493,4 @@ E-CommerceOrderManagement/
 
 **E-Commerce Order Management System**
 
-Developed as a backend development assessment project using ASP.NET Core Web API and SQL Server.
-
----
+Developed as a backend development assessment project using ASP.NET Core Web API, Entity Framework Core, and SQL Server.
